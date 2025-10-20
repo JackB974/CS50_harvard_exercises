@@ -1,0 +1,4 @@
+total amount = bill + tax_amount
+        / tip
+tax amount = bill * tax
+le tout /2

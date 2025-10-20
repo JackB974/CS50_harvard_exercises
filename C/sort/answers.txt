@@ -1,0 +1,11 @@
+sort1 uses: bubble sorting
+
+How do you know?: Takes a lot of time with a lot of data in the worst case scenario (randomize 50000 numbers) /////random 5k 0.10s / reversed 5k 0.11s / sorted 5k 0.03s // random 10k 0.21s / reversed 10k 0.26s / sorted 10k 0.07s // random 50k 6.14s / reversed 50k 5.26s / sorted 50k 0.86s
+
+sort2 uses: Merge sorting
+
+How do you know?: It takes basically the same amount of time to sort every type and every amount of list //// random 5k 0.06s / reversed 5k 0.03s / sorted 5k 0.03s // random 10k 0.07s / reversed 10k 0.07 / sorted 10k 0.07s // random 50k 0.78s / reversed 50k 0.68s / sprted 50k 0.62s
+
+sort3 uses: selection sorting
+
+How do you know?:  Take longer than merge sorting and take same amount of time for best and worst case (random 50K and sorted 50K) ////random 5k 0.09s / reversed 5K 0.09s / sorted 5k 0.05s // random 10k 0.13s / reversed 10K 0.21s / sorted 10K 0.14s // random 50K 2.67s / reversed 50K 2.89s / sorted 50K 2.62s
